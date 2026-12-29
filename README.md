@@ -1,49 +1,49 @@
 # Hi, I’m Bill Chen.
 
-I’m a Computer Science and Statistical Sciences double major at the University of Toronto, with a minor in Mathematics. I study how forecasting models learn from earlier mistakes. At Kneron, I worked on a compiler for edge AI chips.
+I’m double majoring in Computer Science and Statistical Sciences at the University of Toronto, with a minor in Mathematics. I’m working on forecasting, and I spent the summer of 2026 at Kneron working on a compiler for edge AI chips.
 
-[Portfolio](https://personal-homepage-six-kappa.vercel.app/en/) · [中文主页](https://personal-homepage-six-kappa.vercel.app/zh/) · [English CV (PDF)](https://personal-homepage-six-kappa.vercel.app/resume/CV_EN.pdf) · [中文简历 (PDF)](https://personal-homepage-six-kappa.vercel.app/resume/CV_ZH.pdf) · [LinkedIn](https://www.linkedin.com/in/ziang-chen-396648344/)
+[Personal website](https://personal-homepage-six-kappa.vercel.app/en/) · [中文主页](https://personal-homepage-six-kappa.vercel.app/zh/) · [English CV (PDF)](https://personal-homepage-six-kappa.vercel.app/resume/CV_EN.pdf) · [中文简历 (PDF)](https://personal-homepage-six-kappa.vercel.app/resume/CV_ZH.pdf) · [LinkedIn](https://www.linkedin.com/in/ziang-chen-396648344/)
 
 [![A Toronto streetcar passes a pad thai shop, a soccer ball and a house for sale. Open Bill’s illustrated journal.](assets/toronto.png)](https://personal-homepage-six-kappa.vercel.app/en/#about)
 
-I’ve tried just about every pad thai in downtown Toronto. Even at the same restaurant, I come home with a different story depending on who came along. That’s how I explain [StoryPin](https://newhacks25final.vercel.app/). At NewHacks, I built [the part of our map](https://github.com/billchenziang33/newhacks25/blob/9efc93dc028f8c8fd110fa106b8d40c8eb2a72c4/src/App.jsx#L40-L62) that keeps several visits under one pin.
+I’m totally a foodie. I’ve tried just about every pad thai in downtown Toronto. If you know a place I’ve missed, I’d love to hear about it.
 
-## Three projects to try
+Say we both went to the same restaurant, but on different days. On [StoryPin](https://newhacks25final.vercel.app/), we’d each have our own story under the same pin. I built [that part of our map](https://github.com/billchenziang33/newhacks25/blob/9efc93dc028f8c8fd110fa106b8d40c8eb2a72c4/src/App.jsx#L40-L62) at NewHacks.
 
-### [UpUp](https://personal-homepage-six-kappa.vercel.app/en/#qleda) · When is grading done?
+## A few things I’ve worked on
 
-I built UpUp for an IELTS school. When a teaching assistant uploads a marked copy, the task leaves the queue. The teacher can then include that copy in the student’s daily feedback PDF.
+### [QLEDA UpUp](https://personal-homepage-six-kappa.vercel.app/en/#qleda)
 
-UpUp has managed **33 teacher profiles** and **at least 111 student records**, including archived records. I estimate its economic value to the school at **$2,500**.
+I built QLEDA UpUp for an IELTS school. If you’re a teaching assistant and you’ve just uploaded a marked assignment, you’ve already done your part. I set it up so the assignment comes off your list right then, and the teacher can include the same copy in that student’s feedback PDF for the day.
 
-[Try a sample assignment](https://personal-homepage-six-kappa.vercel.app/en/#qleda) · React, TypeScript, Node.js and MySQL · API v128 on CloudBase
+The school has used QLEDA UpUp to manage **33 teacher profiles** and **at least 111 student records**, including archived records. I estimate its economic value to the school at **$2,500**.
 
-### [Toronto Fourcast](https://github.com/billchenziang33/toronto-home-price-prediction-2026) · The feature we dropped
+[Try it with a sample assignment](https://personal-homepage-six-kappa.vercel.app/en/#qleda) · React, TypeScript, Node.js and MySQL · API v128 on CloudBase
 
-Can we estimate what a home will sell for without seeing the asking price? I built the monthly backtest for our SSU Data Dash team. We tested on 10,069 simulated sales, training only on earlier months.
+### [Toronto Fourcast](https://github.com/billchenziang33/toronto-home-price-prediction-2026)
 
-Adjusting for nearby prediction errors made our six-month result worse. Median absolute percentage error went from **7.07% to 7.24%**. We kept the simpler model.
+For SSU Data Dash, my team tried to predict how much a home in Toronto would sell for without knowing the asking price. I wrote the backtest so we could go through six months of sales one month at a time, always training on earlier sales.
 
-[Compare R52 and R151](https://github.com/billchenziang33/toronto-home-price-prediction-2026/blob/main/reports/validation_report.md) · [Reproduce the predictions](https://github.com/billchenziang33/toronto-home-price-prediction-2026#reproduce-the-submitted-predictions)
+One thing we tried was adjusting each estimate based on how far off we’d been on nearby homes. On the same 10,069 simulated sales, our median absolute percentage error went from **7.07% to 7.24%**, so we left that adjustment out.
 
-### [Bill’s Small World](https://bill-chen-small-world.vercel.app/) · What counts as five?
+[Compare the two runs](https://github.com/billchenziang33/toronto-home-price-prediction-2026/blob/main/reports/validation_report.md) · [Reproduce our predictions](https://github.com/billchenziang33/toronto-home-price-prediction-2026#reproduce-the-submitted-predictions)
 
-Try **4** and **5**. The only thing that moves is the thumb. I fixed a rule that counted four extended fingers before checking for a fifth. The demo runs the same rules on 21 sample landmarks, so you can try it with your camera off.
+### [Bill’s Small World](https://bill-chen-small-world.vercel.app/)
 
-[Try the five gestures](https://bill-chen-small-world.vercel.app/) · [Explore the original training code](https://github.com/billchenziang33/Bill-Chen-s-small-world#启动)
+I had a bug where I could hold up five fingers and get a four. The rule I wrote was checking the other four fingers and returning the answer before it got to my thumb.
 
-## Two questions I keep coming back to
+You can [try 4 and 5 with your camera off](https://bill-chen-small-world.vercel.app/). I used two sets of 21 hand landmarks for the example and only changed the position of the thumb. Here’s the [training code](https://github.com/billchenziang33/Bill-Chen-s-small-world#启动).
 
-**Can a forecast learn from a past mistake?** I run the same case with and without notes retrieved from past errors. Both runs finish before I check the answer. [Research notes](https://personal-homepage-six-kappa.vercel.app/en/#forecast)
+## Research and my internship
 
-**Why would a chip load the same weights twice?** At Kneron, I traced memory transfers and compared how the compiler grouped operations. In one slowdown, the most useful clue was a grouping the new search had skipped. [Internship](https://personal-homepage-six-kappa.vercel.app/en/#kneron)
+**Forecasting at U of T.** I’m trying to find out when it helps to show a model notes on its earlier mistakes. I run the same forecast twice, with and without those notes, and wait until both runs finish before I look at the actual outcome. [How I compare them](https://personal-homepage-six-kappa.vercel.app/en/#forecast)
 
-## Around Toronto
+**Kneron.** Part of my internship was figuring out why a chip would load the same weights more than once. When one of our changes slowed things down, I went back and compared the groupings each version of the compiler had actually tried. The new search had skipped a faster one. [More about my internship](https://personal-homepage-six-kappa.vercel.app/en/#kneron)
 
-I skate at Varsity Arena every week. Our [figure skating project](https://csc316-inside-figure-skating-progra.vercel.app/) follows a jump from the ice to the score sheet. You can also [see the movements in 3D](https://billchenziang33.github.io/figure-skate-database-3d/).
+## A little more about me
 
-I play soccer and cheer for Manchester City and Argentina. I sing, too. I made the top 15 in Toronto’s K王 singing competition and went on to the finals.
+I skate at Varsity Arena every week. In one of my classes, our group put together [a guide to figure skating scores](https://csc316-inside-figure-skating-progra.vercel.app/). You can pick a jump, see how the judges scored it and [look at the movement in 3D](https://billchenziang33.github.io/figure-skate-database-3d/).
 
-[More projects](https://personal-homepage-six-kappa.vercel.app/en/#projects) · [Leave a reminder in Memory Care](https://memory-care-lake.vercel.app/) · [Seven routes into Toronto](https://supply-chain-agent-gold.vercel.app/dashboard?demo=1)
+I also play soccer and cheer for Manchester City and Argentina. I love singing, and I made the top 15 in Toronto’s K王 singing competition and qualified for the finals.
 
-**Know a pad thai spot I might’ve missed?**
+[More projects](https://personal-homepage-six-kappa.vercel.app/en/#projects) · [Memory Care](https://memory-care-lake.vercel.app/) · [Supply chain map](https://supply-chain-agent-gold.vercel.app/dashboard?demo=1)
