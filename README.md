@@ -8,7 +8,7 @@ I’m totally a foodie. I’ve tried just about every pad thai in downtown Toron
 
 I skate at U of T’s Varsity Arena every week. I play soccer and cheer for Manchester City and Argentina. I sing, too. I made the top 15 in Toronto’s K王 singing competition and went on to the finals.
 
-[Explore all 8 projects](https://bill-chen-projects.vercel.app/) · [Figure skating in 3D](https://bill-chen-projects.vercel.app/#skating) · [中文项目索引](https://bill-chen-projects.vercel.app/zh/)
+[All 8 projects](https://bill-chen-projects.vercel.app/) · [Skating in 3D](https://bill-chen-projects.vercel.app/#skating) · [中文](https://bill-chen-projects.vercel.app/zh/)
 
 ## [StoryPin](https://github.com/billchenziang33/newhacks25/blob/9efc93dc028f8c8fd110fa106b8d40c8eb2a72c4/src/App.jsx#L40-L62) · NewHacks
 
